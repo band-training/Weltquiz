@@ -1,6 +1,6 @@
 // Weltquiz Service Worker: legt alles beim ersten Besuch ab, danach läuft die App offline.
 // Bei einer neuen App-Version die Zahl bei CACHE erhöhen.
-const CACHE = 'weltquiz-v1';
+const CACHE = 'weltquiz-v2';
 const FILES = [
   './', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png',
