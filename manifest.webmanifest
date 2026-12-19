@@ -1,0 +1,17 @@
+{
+  "name": "Weltquiz – Länder, Flaggen und Hauptstädte",
+  "short_name": "Weltquiz",
+  "description": "Lern- und Quizspiel zu den Ländern der Welt",
+  "lang": "de",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#18346e",
+  "theme_color": "#18346e",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
